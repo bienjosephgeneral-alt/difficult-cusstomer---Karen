@@ -1,0 +1,6 @@
+{
+  "name": "V-Engine: Support Behavior Simulation",
+  "description": "High-fidelity diagnostic simulation of high-conflict customer support interactions. Features autonomous AI behavior modeling and real-time biometric visualization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": []
+}
